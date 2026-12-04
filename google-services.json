@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "167675372793",
+    "project_id": "strovia-9fc83",
+    "storage_bucket": "strovia-9fc83.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:167675372793:android:6019e7eaf665808c7aae28",
+        "android_client_info": {
+          "package_name": "com.app.strovia"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBcX9qmpuBwe6eJ5uM3uTtu3xRDxOQOtcc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
