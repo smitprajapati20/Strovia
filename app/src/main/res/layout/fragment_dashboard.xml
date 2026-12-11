@@ -42,7 +42,7 @@
                             android:id="@+id/tvGreeting"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:textColor="@color/primary_light"
+                            android:textColor="@color/on_header_muted"
                             android:textSize="14sp" />
 
                         <TextView
@@ -80,7 +80,7 @@
                     android:layout_height="wrap_content"
                     android:layout_marginTop="24dp"
                     android:text="@string/total_inventory_value"
-                    android:textColor="@color/primary_light"
+                    android:textColor="@color/on_header_muted"
                     android:textSize="13sp" />
 
                 <TextView

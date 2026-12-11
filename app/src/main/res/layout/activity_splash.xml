@@ -36,7 +36,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="6dp"
             android:text="@string/splash_tagline"
-            android:textColor="@color/primary_light"
+            android:textColor="@color/on_header_muted"
             android:textSize="15sp" />
     </LinearLayout>
 
