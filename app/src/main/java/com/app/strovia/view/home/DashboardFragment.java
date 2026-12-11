@@ -75,8 +75,7 @@ public class DashboardFragment extends Fragment {
     // Direction 1: screen -> (later) other screens
     private void setupClickListeners() {
         btnNotifications.setOnClickListener(v -> comingSoon(getString(R.string.notifications)));
-        cardAddProduct.setOnClickListener(v -> comingSoon(getString(R.string.add_product)));
-        cardStockIn.setOnClickListener(v -> comingSoon(getString(R.string.stock_in)));
+        cardAddProduct.setOnClickListener(v -> ((HomeActivity) requireActivity()).openAddProduct());        cardStockIn.setOnClickListener(v -> comingSoon(getString(R.string.stock_in)));
         cardStockOut.setOnClickListener(v -> comingSoon(getString(R.string.stock_out)));
     }
 
